@@ -1,0 +1,5 @@
+{
+  "name": "Dynamic Creative Portfolio CMS",
+  "description": "A fully dynamic portfolio website where an administrator can login to manage content, layout, and styling. The frontend dynamically renders all changes, providing a seamless content management experience.",
+  "requestFramePermissions": []
+}
